@@ -1,0 +1,8 @@
+pandas
+duckdb
+pandera
+streamlit
+pytest
+ruff
+faker
+schedule

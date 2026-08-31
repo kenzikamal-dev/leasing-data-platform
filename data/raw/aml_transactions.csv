@@ -1,0 +1,101 @@
+transaction_id,customer_id,transaction_date,amount,currency,counterparty,risk_flag
+T-0001,C-0166,2026-07-08,12790.94,USD,Ruiz-Allen,Medium
+T-0002,C-0083,2025-12-29,15400.68,USD,Jordan PLC,High
+T-0003,C-0042,2025-09-04,95638.95,EUR,Garcia and Sons,Medium
+T-0004,C-0024,2025-11-21,7169.86,USD,Harris Group,Medium
+T-0005,C-0200,2026-03-12,93051.87,GBP,"Jones, Becker and Daugherty",Medium
+T-0006,C-0170,2026-02-06,7282.85,USD,Walker and Sons,Medium
+T-0007,C-0168,2025-11-16,87446.41,USD,Johnson Inc,Low
+T-0008,C-0051,2026-07-31,91607.17,USD,Martinez-Ramirez,High
+T-0009,C-0022,2026-04-01,24989.62,USD,Orozco-Davis,Low
+T-0010,C-0030,2026-08-02,18792.48,USD,"Wilson, Trujillo and Moody",Low
+T-0011,C-0039,2026-03-13,15978.16,USD,"Mays, Allen and Alvarez",High
+T-0012,C-0180,2025-12-08,96210.83,USD,Sandoval Ltd,Medium
+T-0013,C-0036,2026-05-22,10082.83,USD,Montoya-Robinson,Medium
+T-0014,C-0023,2026-01-26,16013.72,USD,Garcia-Gordon,Low
+T-0015,C-0047,2025-11-20,8975.86,USD,"Ramirez, Simmons and Bailey",Low
+T-0016,C-0035,2026-01-06,73684.94,USD,Hawkins-Martin,High
+T-0017,C-0195,2026-05-26,46575.51,USD,"Armstrong, Contreras and Lee",High
+T-0018,C-0192,2026-06-25,74319.69,USD,Mclaughlin Ltd,Medium
+T-0019,C-0111,2025-11-02,41126.94,USD,Gonzalez LLC,Low
+T-0020,C-0046,2026-02-13,48257.61,EUR,"Cole, Montgomery and Johnson",High
+T-0021,C-0199,2026-05-21,54494.31,USD,"Harris, Burton and Beard",Medium
+T-0022,C-0046,2025-12-16,14543.57,USD,"Reynolds, Watts and Bass",Medium
+T-0023,C-0175,2025-10-26,42504.45,USD,Smith-Brooks,High
+T-0024,C-0003,2026-03-12,59760.81,USD,"Cameron, Fisher and Miller",Low
+T-0025,C-0153,2025-10-25,32237.73,USD,Hernandez Inc,High
+T-0026,C-0152,2026-02-04,23397.12,EUR,"Hess, Adams and Meyer",High
+T-0027,C-0090,2026-03-20,73549.55,EUR,"Schmidt, Santana and Vargas",Low
+T-0028,C-0190,2026-08-16,74918.41,USD,"Joyce, Mercado and Moore",High
+T-0029,C-0184,2026-08-28,68360.3,USD,"Guerrero, Lewis and Cole",Low
+T-0030,C-0178,2025-10-31,60428.59,EUR,Ramirez-Green,Medium
+T-0031,C-0059,2025-11-15,97044.12,USD,"Yates, Houston and Gonzalez",Low
+T-0032,C-0109,2025-12-15,93841.04,USD,"Marshall, Davis and Perkins",Medium
+T-0033,C-0100,2026-06-16,34159.79,GBP,Lester and Sons,Low
+T-0034,C-0007,2026-05-25,29638.94,USD,"Herring, Wilson and Mendoza",Medium
+T-0035,C-0040,2026-07-27,7436.33,GBP,"Marquez, Velasquez and Brown",High
+T-0036,C-0109,2025-11-02,16695.72,USD,Lindsey and Sons,Medium
+T-0037,C-0143,2026-07-27,52011.42,USD,"Garrison, Stephens and Jones",Medium
+T-0038,C-0016,2026-03-14,47095.88,EUR,Morgan PLC,Low
+T-0039,C-0110,2025-10-02,86886.61,USD,Rivera-Taylor,Low
+T-0040,C-0033,2025-11-02,86701.04,USD,Henry-Massey,High
+T-0041,C-0028,2025-10-19,37527.08,USD,Hale Inc,High
+T-0042,C-0176,2026-03-06,65014.8,USD,"Ramos, Henderson and Schultz",Medium
+T-0043,C-0074,2025-09-27,8076.38,USD,Murray-Maldonado,Low
+T-0044,C-0093,2026-08-27,91258.15,USD,Johnson-Cannon,Medium
+T-0045,C-0197,2026-06-10,65784.67,USD,"Vazquez, Roy and Sharp",High
+T-0046,C-0079,2025-09-28,64176.11,USD,Todd Ltd,Medium
+T-0047,C-0200,2026-03-31,99813.76,USD,Watts Group,Medium
+T-0048,C-0045,2026-08-12,94848.16,USD,Gonzales PLC,High
+T-0049,C-0036,2026-04-23,84493.17,USD,Cobb Ltd,Medium
+T-0050,C-0029,2026-08-18,9191.74,USD,Ball LLC,Low
+T-0051,C-0132,2025-12-21,16650.5,USD,"Wilson, Rocha and Brewer",High
+T-0052,C-0189,2026-05-31,80290.34,USD,Moore-Gardner,Low
+T-0053,C-0103,2025-10-22,31236.15,GBP,"Ray, Woods and Henry",Medium
+T-0054,C-0109,2026-07-28,54046.59,USD,Hernandez LLC,Medium
+T-0055,C-0187,2026-02-28,68668.47,USD,Edwards Group,Low
+T-0056,C-0008,2025-09-12,87501.1,USD,Mcdonald-Williams,Medium
+T-0057,C-0016,2025-09-15,49028.26,USD,"Green, Sanchez and Reed",Low
+T-0058,C-0116,2025-12-31,14658.31,USD,Ramsey-Hill,Medium
+T-0059,C-0086,2025-10-22,12572.22,USD,Hart-Young,High
+T-0060,C-0093,2025-10-22,97147.08,GBP,Hunt-Ewing,Medium
+T-0061,C-0052,2026-01-11,81097.53,USD,Diaz and Sons,Medium
+T-0062,C-0007,2026-06-12,6655.81,USD,Blair-Tran,Medium
+T-0063,C-0136,2025-09-12,69254.78,USD,Brown-Clark,Medium
+T-0064,C-0153,2026-01-26,29107.26,USD,"Grant, Montgomery and Buchanan",Low
+T-0065,C-0002,2025-09-04,36707.46,GBP,"Osborne, Benton and Chase",High
+T-0066,C-0199,2026-03-09,24034.73,USD,Brown LLC,High
+T-0067,C-0113,2026-06-18,92587.08,EUR,Grimes LLC,High
+T-0068,C-0112,2026-06-30,83203.34,USD,Zamora PLC,Medium
+T-0069,C-0135,2026-05-26,27852.04,USD,Garrett-Green,High
+T-0070,C-0005,2026-07-08,8048.04,GBP,Kelley Group,Medium
+T-0071,C-0109,2026-02-27,14515.88,GBP,Black Group,Medium
+T-0072,C-0007,2026-05-18,76734.12,EUR,Rice Inc,Low
+T-0073,C-0151,2026-01-22,51137.1,USD,Moore Inc,High
+T-0074,C-0010,2025-10-19,6866.55,USD,Montgomery-Phillips,Medium
+T-0075,C-0140,2025-10-30,77985.91,USD,"Brewer, Estrada and Parker",High
+T-0076,C-0145,2025-12-15,76942.29,EUR,Sanchez Group,Medium
+T-0077,C-0070,2026-06-01,59546.04,USD,Richardson Ltd,Medium
+T-0078,C-0182,2026-07-04,11248.99,EUR,Lewis-Collins,Low
+T-0079,C-0157,2026-06-09,62840.68,USD,Murray Inc,Medium
+T-0080,C-0166,2026-06-25,83862.44,EUR,Dougherty-Welch,High
+T-0081,C-0102,2025-10-25,79415.96,USD,Todd-Cline,Medium
+T-0082,C-0058,2025-09-13,66562.56,USD,Kramer-Griffith,Medium
+T-0083,C-0176,2026-01-11,16426.4,USD,"Vega, Carter and Chung",Medium
+T-0084,C-0192,2026-07-28,32798.52,USD,Barnett Group,Medium
+T-0085,C-0026,2026-01-14,19101.79,USD,Conner-Roy,High
+T-0086,C-0125,2026-03-04,50589.73,USD,"Wagner, Hull and Ingram",Low
+T-0087,C-0045,2026-05-23,77408.54,USD,Allen-Terry,Low
+T-0088,C-0177,2026-03-06,96868.88,USD,Rivera-Compton,Medium
+T-0089,C-0150,2026-02-15,59003.94,USD,"Brown, Watts and Johnson",Medium
+T-0090,C-0004,2026-05-07,11364.58,EUR,Kaiser LLC,Low
+T-0091,C-0111,2025-11-24,85571.55,GBP,Clark LLC,Low
+T-0092,C-0055,2025-11-08,49390.51,USD,"Scott, Edwards and Fletcher",High
+T-0093,C-0139,2026-01-20,85203.83,USD,Roman Inc,Medium
+T-0094,C-0041,2025-09-30,67771.82,USD,"Greene, Fox and Griffith",Medium
+T-0095,C-0170,2026-06-13,64638.16,USD,"Williams, Cantrell and Allen",High
+T-0096,C-0140,2025-10-01,94652.84,EUR,"Gonzalez, Robinson and Sullivan",Low
+T-0097,C-0176,2025-12-25,71672.61,USD,Williams Group,Medium
+T-0098,C-0130,2026-07-07,89070.34,EUR,"Jones, Miller and Brady",Medium
+T-0099,C-0038,2026-06-03,90257.45,USD,Chang-Murphy,Medium
+T-0100,C-0006,2026-01-18,74440.89,USD,Yu-Garrison,Medium
